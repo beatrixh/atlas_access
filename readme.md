@@ -1,6 +1,6 @@
 Misc scripts for interacting with Atlas.
 
-For programmatic tracker updates, download example_atlas_update_request_sheet.xlsx. The sheet is currently formatted for two types of updates:
+For programmatic tracker updates, download example_atlas_update_request_sheet.xlsx. It is populated with an example you should delete. The template is currently formatted for two types of updates:
 
 1. If you want to filter to specific rows based on columns A1, A2, A3, ... AN:
 	- set "use_filter_col"==TRUE
